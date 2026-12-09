@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Knowledge Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="quiz-container">
+
+        <header>
+            <h1>Quick Knowledge Quiz</h1>
+            <p>Test your knowledge with 3 simple questions!</p>
+        </header>
+
+        <div id="quiz-area">
+            <div class="quiz-info">
+                <span id="question-number">Question 1 of 3</span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <div class="progress-track">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question">Loading question...</h2>
+
+            <div id="answer-buttons" class="answer-buttons"></div>
+
+            <p id="feedback" aria-live="polite"></p>
+
+            <button id="next-btn" class="next-btn" hidden>
+                Next Question →
+            </button>
+        </div>
+
+        <div id="result-area" hidden>
+            <div class="result-icon">🏆</div>
+            <h2>Quiz Completed!</h2>
+            <p id="final-score">Your Score: 0 / 3</p>
+            <p id="result-message"></p>
+            <button id="restart-btn">Restart Quiz ↻</button>
+        </div>
+
+        <footer>
+            <p>Made with HTML, CSS & JavaScript</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
